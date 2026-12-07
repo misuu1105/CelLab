@@ -344,8 +344,118 @@ class ForestFireSpec(BaseAutomatonSpec):
         return self
 
 
+class TransitionClause(BaseModel):
+    """Single declarative state-transition clause for CustomRuleSpec."""
+
+    model_config = ConfigDict(validate_assignment=True, extra="forbid", populate_by_name=True)
+
+    from_state: int
+    to_state: int
+    neighbor_state: int | None = None
+    min_neighbors: int = 0
+    max_neighbors: int | None = None
+    probability: float = 1.0
+
+    @field_validator("from_state", "to_state", "min_neighbors", mode="before")
+    @classmethod
+    def _reject_bool_int(cls, v: Any) -> int:
+        if isinstance(v, bool) or not isinstance(v, int):
+            raise ValueError(f"Expected an integer, got {v!r}")
+        return int(v)
+
+    @field_validator("neighbor_state", "max_neighbors", mode="before")
+    @classmethod
+    def _reject_bool_optional_int(cls, v: Any) -> int | None:
+        if v is None:
+            return None
+        if isinstance(v, bool) or not isinstance(v, int):
+            raise ValueError(f"Expected an integer or None, got {v!r}")
+        return int(v)
+
+    @field_validator("probability", mode="before")
+    @classmethod
+    def _validate_probability(cls, v: Any) -> float:
+        if isinstance(v, bool) or not isinstance(v, (int, float)):
+            raise ValueError(f"Probability must be a float in [0.0, 1.0], got {v!r}")
+        val = float(v)
+        if not math.isfinite(val) or val < 0.0 or val > 1.0:
+            raise ValueError(f"Probability must be between 0.0 and 1.0, got {val}")
+        return val
+
+    @model_validator(mode="after")
+    def _validate_clause(self) -> TransitionClause:
+        if self.min_neighbors < 0:
+            raise ValueError(f"min_neighbors must be >= 0, got {self.min_neighbors}")
+        if self.neighbor_state is None and (
+            self.min_neighbors > 0 or self.max_neighbors is not None
+        ):
+            raise ValueError(
+                "neighbor_state must be specified when min_neighbors > 0 or max_neighbors is set"
+            )
+        if self.max_neighbors is not None and self.min_neighbors > self.max_neighbors:
+            raise ValueError(
+                f"min_neighbors ({self.min_neighbors}) cannot exceed "
+                f"max_neighbors ({self.max_neighbors})"
+            )
+        return self
+
+
+class CustomRuleSpec(BaseAutomatonSpec):
+    """Generic multi-state 2D cellular automaton specification driven by transition clauses."""
+
+    kind: Literal["custom"] = "custom"
+    name: str = "Custom Automaton"
+    transitions: list[TransitionClause] = Field(default_factory=list)
+    seed: int | None = None
+
+    @property
+    def is_stochastic(self) -> bool:
+        return any(0.0 < t.probability < 1.0 for t in self.transitions)
+
+    @model_validator(mode="after")
+    def _validate_custom(self) -> CustomRuleSpec:
+        if "state_names" not in self.model_fields_set and len(self.state_names) != self.num_states:
+            object.__setattr__(
+                self,
+                "state_names",
+                [f"STATE_{i}" for i in range(self.num_states)],
+            )
+        self._validate_common_invariants()
+        max_n = self.max_neighbors
+        for idx, clause in enumerate(self.transitions):
+            if clause.from_state < 0 or clause.from_state >= self.num_states:
+                raise ValueError(
+                    f"transitions[{idx}].from_state ({clause.from_state}) must be in "
+                    f"[0, {self.num_states - 1}]"
+                )
+            if clause.to_state < 0 or clause.to_state >= self.num_states:
+                raise ValueError(
+                    f"transitions[{idx}].to_state ({clause.to_state}) must be in "
+                    f"[0, {self.num_states - 1}]"
+                )
+            if clause.neighbor_state is not None:
+                if clause.neighbor_state < 0 or clause.neighbor_state >= self.num_states:
+                    raise ValueError(
+                        f"transitions[{idx}].neighbor_state ({clause.neighbor_state}) must be in "
+                        f"[0, {self.num_states - 1}]"
+                    )
+                if clause.min_neighbors > max_n:
+                    raise ValueError(
+                        f"transitions[{idx}].min_neighbors ({clause.min_neighbors}) out of range "
+                        f"[0, {max_n}] for neighborhood '{self.neighborhood.value}'"
+                    )
+                if clause.max_neighbors is not None and (
+                    clause.max_neighbors < 0 or clause.max_neighbors > max_n
+                ):
+                    raise ValueError(
+                        f"transitions[{idx}].max_neighbors ({clause.max_neighbors}) out of range "
+                        f"[0, {max_n}] for neighborhood '{self.neighborhood.value}'"
+                    )
+        return self
+
+
 AutomatonSpec = Annotated[
-    Union[LifeLikeSpec, GenerationsSpec, LangtonSpec, ForestFireSpec],
+    Union[LifeLikeSpec, GenerationsSpec, LangtonSpec, ForestFireSpec, CustomRuleSpec],
     Field(discriminator="kind"),
 ]
 

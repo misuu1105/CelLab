@@ -79,6 +79,23 @@ def create_initial_engine(selected_type:str, size:int, density:int, history_flag
 
 
 
+PALETTE = np.array(
+    [
+        [255, 255, 255],  # 0: White
+        [20, 50, 150],    # 1: Dark Blue
+        [220, 40, 40],    # 2: Red
+        [40, 180, 60],    # 3: Green
+        [240, 140, 20],   # 4: Orange
+        [140, 50, 190],   # 5: Purple
+        [20, 190, 200],   # 6: Cyan
+        [240, 220, 40],   # 7: Yellow
+        [120, 120, 120],  # 8: Gray
+        [140, 80, 40],    # 9: Brown
+    ],
+    dtype=np.uint8,
+)
+
+
 #functie ajutatoare care transforma o matrice de cifre intr o pagina colorata rgb
 def grid_to_image(grid:np.ndarray, agents=None, cell_size:int=15)->np.ndarray:
     """
@@ -92,13 +109,7 @@ def grid_to_image(grid:np.ndarray, agents=None, cell_size:int=15)->np.ndarray:
     Dacă există agenți (ex: Langton's Ant), le evidențiază poziția cu Magenta.
     """
     h,w=grid.shape
-    #cream o matrice de pixeli(inaltime,latime,3canale de culoare)
-    img=np.zeros((h,w,3), dtype=np.uint8)
-
-    #coloram celula dupa valoarea lor
-    img[grid==0]=[255,255,255] #alb
-    img[grid==1]=[20,50,150] #albastru inchis
-    img[grid==2]=[220,40,40] #rosu
+    img=PALETTE[np.mod(grid, len(PALETTE))].copy()
 
 
     if agents:
@@ -128,7 +139,7 @@ step=current_state.step
 
 #interfata principala
 st.title("CelLab - Simulator de Automate Celulare")
-st.caption(f"Generația: {step} | Model:{tip_automat}")
+st.caption(f"Generația: {step} | Model: {st.session_state.engine.spec.name}")
 
 #imp zona in 2 col: grila (stanga) si controalele (dreapta)
 col_grila,col_controale=st.columns([2,1])
@@ -168,7 +179,7 @@ with col_controale:
         if st.button("💾 Salveaza Starea", use_container_width=True):
             engine=st.session_state.engine
             save_simulation(engine.state,engine.spec,save_name)
-            st.success(f"Salvat cu succes ca  '{save_name}' (.json + .npz)")
+            st.success(f"Salvat cu succes ca  '{save_name}' (.json)")
 
     with col_t:
         #incarcarea starii

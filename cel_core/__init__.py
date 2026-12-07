@@ -4,16 +4,18 @@ from cel_core.engine import CycleTracker, SimulationEngine
 from cel_core.grid import MOORE_KERNEL, VON_NEUMANN_KERNEL, get_kernel, neighbor_count, pad
 from cel_core.hashing import state_key
 from cel_core.oracle import AutomataOracle
-from cel_core.rules import BaseRule, build_rule, make_rng_state
+from cel_core.rules import BaseRule, CustomRule, build_rule, make_rng_state
 from cel_core.spec import (
     SPEC_ADAPTER,
     AutomatonSpec,
     BaseAutomatonSpec,
+    CustomRuleSpec,
     ForestFireSpec,
     GenerationsSpec,
     LangtonSpec,
     LifeLikeSpec,
     RuleSpec,
+    TransitionClause,
     max_neighbors_for,
     parse_spec,
 )
@@ -40,6 +42,8 @@ __all__ = [
     "BaseAutomatonSpec",
     "BaseRule",
     "BoundaryCondition",
+    "CustomRule",
+    "CustomRuleSpec",
     "CycleTracker",
     "Direction",
     "ForestFireSpec",
@@ -54,6 +58,7 @@ __all__ = [
     "QueryResultQ5",
     "RuleSpec",
     "SimulationEngine",
+    "TransitionClause",
     "WorldState",
     "build_rule",
     "get_kernel",

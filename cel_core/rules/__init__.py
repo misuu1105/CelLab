@@ -5,11 +5,13 @@ from __future__ import annotations
 from typing import Any
 
 from cel_core.rules.base import BaseRule, generator_from_state, make_rng_state
+from cel_core.rules.custom import CustomRule
 from cel_core.rules.forest_fire import ForestFireRule
 from cel_core.rules.langton import LangtonRule
 from cel_core.rules.totalistic import GenerationsRule, LifeLikeRule
 from cel_core.spec import (
     BaseAutomatonSpec,
+    CustomRuleSpec,
     ForestFireSpec,
     GenerationsSpec,
     LangtonSpec,
@@ -22,6 +24,7 @@ RULE_REGISTRY: dict[type[BaseAutomatonSpec], type[BaseRule]] = {
     GenerationsSpec: GenerationsRule,
     LangtonSpec: LangtonRule,
     ForestFireSpec: ForestFireRule,
+    CustomRuleSpec: CustomRule,
 }
 
 
@@ -37,6 +40,7 @@ def build_rule(spec: BaseAutomatonSpec | dict[str, Any] | str) -> BaseRule:
 __all__ = [
     "RULE_REGISTRY",
     "BaseRule",
+    "CustomRule",
     "ForestFireRule",
     "GenerationsRule",
     "LangtonRule",
