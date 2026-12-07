@@ -1,0 +1,66 @@
+{
+  "name": "Sampled stochastic #0047",
+  "boundary": "fixed",
+  "neighborhood": "moore",
+  "num_states": 5,
+  "state_names": [
+    "STATE_0",
+    "STATE_1",
+    "STATE_2",
+    "STATE_3",
+    "STATE_4"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 1,
+      "to_state": 3,
+      "neighbor_state": 3,
+      "min_neighbors": 1,
+      "max_neighbors": null,
+      "probability": 0.076
+    },
+    {
+      "from_state": 4,
+      "to_state": 3,
+      "neighbor_state": 3,
+      "min_neighbors": 7,
+      "max_neighbors": 7,
+      "probability": 0.577
+    },
+    {
+      "from_state": 4,
+      "to_state": 1,
+      "neighbor_state": 4,
+      "min_neighbors": 6,
+      "max_neighbors": 7,
+      "probability": 1.0
+    },
+    {
+      "from_state": 3,
+      "to_state": 2,
+      "neighbor_state": null,
+      "min_neighbors": 0,
+      "max_neighbors": null,
+      "probability": 0.67
+    },
+    {
+      "from_state": 3,
+      "to_state": 2,
+      "neighbor_state": 3,
+      "min_neighbors": 8,
+      "max_neighbors": null,
+      "probability": 0.54
+    },
+    {
+      "from_state": 0,
+      "to_state": 2,
+      "neighbor_state": 2,
+      "min_neighbors": 4,
+      "max_neighbors": 8,
+      "probability": 0.323
+    }
+  ],
+  "seed": 1173186254
+}

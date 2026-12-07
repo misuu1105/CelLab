@@ -1,0 +1,39 @@
+{
+  "name": "Sampled lifelike #0280",
+  "boundary": "toroidal",
+  "neighborhood": "von_neumann",
+  "num_states": 2,
+  "state_names": [
+    "DEAD",
+    "ALIVE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 1,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 0,
+      "max_neighbors": 2,
+      "probability": 1.0
+    },
+    {
+      "from_state": 1,
+      "to_state": 0,
+      "neighbor_state": null,
+      "min_neighbors": 0,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 3,
+      "max_neighbors": 4,
+      "probability": 1.0
+    }
+  ],
+  "seed": null
+}

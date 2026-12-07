@@ -1,0 +1,42 @@
+{
+  "name": "Sampled stochastic #0372",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 5,
+  "state_names": [
+    "STATE_0",
+    "STATE_1",
+    "STATE_2",
+    "STATE_3",
+    "STATE_4"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 4,
+      "to_state": 3,
+      "neighbor_state": 4,
+      "min_neighbors": 6,
+      "max_neighbors": 7,
+      "probability": 0.842
+    },
+    {
+      "from_state": 4,
+      "to_state": 2,
+      "neighbor_state": 2,
+      "min_neighbors": 2,
+      "max_neighbors": null,
+      "probability": 0.902
+    },
+    {
+      "from_state": 2,
+      "to_state": 1,
+      "neighbor_state": 4,
+      "min_neighbors": 8,
+      "max_neighbors": 8,
+      "probability": 1.0
+    }
+  ],
+  "seed": 428348805
+}

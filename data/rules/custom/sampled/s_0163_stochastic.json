@@ -1,0 +1,47 @@
+{
+  "name": "Sampled stochastic #0163",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 2,
+  "state_names": [
+    "DEAD",
+    "ALIVE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 1,
+      "to_state": 0,
+      "neighbor_state": 0,
+      "min_neighbors": 7,
+      "max_neighbors": null,
+      "probability": 0.948
+    },
+    {
+      "from_state": 1,
+      "to_state": 0,
+      "neighbor_state": 0,
+      "min_neighbors": 1,
+      "max_neighbors": 8,
+      "probability": 0.667
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 0,
+      "min_neighbors": 2,
+      "max_neighbors": null,
+      "probability": 0.814
+    },
+    {
+      "from_state": 1,
+      "to_state": 0,
+      "neighbor_state": 1,
+      "min_neighbors": 2,
+      "max_neighbors": 8,
+      "probability": 0.884
+    }
+  ],
+  "seed": 415764925
+}

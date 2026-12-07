@@ -1,0 +1,47 @@
+{
+  "name": "HighLife (B36/S23)",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 2,
+  "state_names": [
+    "DEAD",
+    "ALIVE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 1,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 2,
+      "max_neighbors": 3,
+      "probability": 1.0
+    },
+    {
+      "from_state": 1,
+      "to_state": 0,
+      "neighbor_state": null,
+      "min_neighbors": 0,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 3,
+      "max_neighbors": 3,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 6,
+      "max_neighbors": 6,
+      "probability": 1.0
+    }
+  ],
+  "seed": null
+}

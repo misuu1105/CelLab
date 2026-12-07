@@ -1,0 +1,55 @@
+{
+  "name": "Contact process (lambda=0.3, delta=0.15)",
+  "boundary": "toroidal",
+  "neighborhood": "von_neumann",
+  "num_states": 2,
+  "state_names": [
+    "VACANT",
+    "OCCUPIED"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 1,
+      "to_state": 0,
+      "neighbor_state": null,
+      "min_neighbors": 0,
+      "max_neighbors": null,
+      "probability": 0.15
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 1,
+      "max_neighbors": 1,
+      "probability": 0.3
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 2,
+      "max_neighbors": 2,
+      "probability": 0.51
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 3,
+      "max_neighbors": 3,
+      "probability": 0.657
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 4,
+      "max_neighbors": 4,
+      "probability": 0.7599
+    }
+  ],
+  "seed": 1103
+}

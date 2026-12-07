@@ -1,0 +1,94 @@
+{
+  "name": "Sampled stochastic #0188",
+  "boundary": "reflective",
+  "neighborhood": "moore",
+  "num_states": 9,
+  "state_names": [
+    "STATE_0",
+    "STATE_1",
+    "STATE_2",
+    "STATE_3",
+    "STATE_4",
+    "STATE_5",
+    "STATE_6",
+    "STATE_7",
+    "STATE_8"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 1,
+      "to_state": 2,
+      "neighbor_state": 2,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 2,
+      "to_state": 3,
+      "neighbor_state": 3,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 0.176
+    },
+    {
+      "from_state": 3,
+      "to_state": 4,
+      "neighbor_state": 4,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 0.882
+    },
+    {
+      "from_state": 4,
+      "to_state": 5,
+      "neighbor_state": 5,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 0.162
+    },
+    {
+      "from_state": 5,
+      "to_state": 6,
+      "neighbor_state": 6,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 0.33
+    },
+    {
+      "from_state": 6,
+      "to_state": 7,
+      "neighbor_state": 7,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 0.67
+    },
+    {
+      "from_state": 7,
+      "to_state": 8,
+      "neighbor_state": 8,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 8,
+      "to_state": 0,
+      "neighbor_state": 0,
+      "min_neighbors": 4,
+      "max_neighbors": null,
+      "probability": 0.361
+    }
+  ],
+  "seed": 1678958039
+}

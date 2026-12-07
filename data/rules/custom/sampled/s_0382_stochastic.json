@@ -1,0 +1,55 @@
+{
+  "name": "Sampled stochastic #0382",
+  "boundary": "reflective",
+  "neighborhood": "moore",
+  "num_states": 2,
+  "state_names": [
+    "DEAD",
+    "ALIVE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 1,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 0,
+      "max_neighbors": 3,
+      "probability": 0.322
+    },
+    {
+      "from_state": 1,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 5,
+      "max_neighbors": 8,
+      "probability": 0.093
+    },
+    {
+      "from_state": 1,
+      "to_state": 0,
+      "neighbor_state": null,
+      "min_neighbors": 0,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 1,
+      "max_neighbors": 2,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 4,
+      "max_neighbors": 8,
+      "probability": 0.364
+    }
+  ],
+  "seed": 1740595740
+}

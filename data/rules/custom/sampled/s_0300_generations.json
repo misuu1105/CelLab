@@ -1,0 +1,64 @@
+{
+  "name": "Sampled generations #0300",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 3,
+  "state_names": [
+    "STATE_0",
+    "STATE_1",
+    "STATE_2"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "custom",
+  "transitions": [
+    {
+      "from_state": 1,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 7,
+      "max_neighbors": 7,
+      "probability": 1.0
+    },
+    {
+      "from_state": 1,
+      "to_state": 2,
+      "neighbor_state": null,
+      "min_neighbors": 0,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 2,
+      "to_state": 0,
+      "neighbor_state": null,
+      "min_neighbors": 0,
+      "max_neighbors": null,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 1,
+      "max_neighbors": 1,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 4,
+      "max_neighbors": 4,
+      "probability": 1.0
+    },
+    {
+      "from_state": 0,
+      "to_state": 1,
+      "neighbor_state": 1,
+      "min_neighbors": 7,
+      "max_neighbors": 7,
+      "probability": 1.0
+    }
+  ],
+  "seed": null
+}
