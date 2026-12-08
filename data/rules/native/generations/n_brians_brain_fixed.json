@@ -1,0 +1,17 @@
+{
+  "name": "n_brians_brain_fixed",
+  "boundary": "fixed",
+  "neighborhood": "moore",
+  "num_states": 3,
+  "state_names": [
+    "S0",
+    "S1",
+    "S2"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "generations",
+  "birth": [
+    2
+  ],
+  "survival": []
+}

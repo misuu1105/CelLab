@@ -1,0 +1,3671 @@
+{
+  "version": 1,
+  "description": "CelLab Lab 11 native-kind rule set (forest_fire, lifelike, generations, langton). Specs are stored in their native kind; see scripts/gen_native_rules.py for the split policy.",
+  "seed": 2026,
+  "rules": [
+    {
+      "rule_id": "n_ff_mo_p0005_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p0005_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            281,
+            743,
+            0
+          ],
+          "activity": 0.0015
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            261,
+            763,
+            0
+          ],
+          "activity": 0.0013
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p0005_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p0005_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            146,
+            878,
+            0
+          ],
+          "activity": 0.0007
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            167,
+            857,
+            0
+          ],
+          "activity": 0.0009
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p0005_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p0005_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            858,
+            166,
+            0
+          ],
+          "activity": 0.0029
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            629,
+            390,
+            5
+          ],
+          "activity": 0.0089
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p0005_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p0005_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            150,
+            874,
+            0
+          ],
+          "activity": 0.0007
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            160,
+            864,
+            0
+          ],
+          "activity": 0.001
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p0005_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p0005_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            820,
+            187,
+            17
+          ],
+          "activity": 0.0189
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            770,
+            242,
+            12
+          ],
+          "activity": 0.0151
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p0005_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p0005_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            263,
+            759,
+            2
+          ],
+          "activity": 0.003
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            262,
+            762,
+            0
+          ],
+          "activity": 0.0026
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p001_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p001_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            80,
+            944,
+            0
+          ],
+          "activity": 0.0008
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            84,
+            940,
+            0
+          ],
+          "activity": 0.0007
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p001_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p001_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            43,
+            981,
+            0
+          ],
+          "activity": 0.0005
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            40,
+            984,
+            0
+          ],
+          "activity": 0.0004
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p001_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p001_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            776,
+            248,
+            0
+          ],
+          "activity": 0.0078
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            670,
+            354,
+            0
+          ],
+          "activity": 0.0074
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p001_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p001_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            48,
+            976,
+            0
+          ],
+          "activity": 0.0004
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            44,
+            980,
+            0
+          ],
+          "activity": 0.0004
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p001_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p001_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            802,
+            212,
+            10
+          ],
+          "activity": 0.0262
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            758,
+            263,
+            3
+          ],
+          "activity": 0.0114
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p001_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p001_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            120,
+            903,
+            1
+          ],
+          "activity": 0.0015
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            130,
+            893,
+            1
+          ],
+          "activity": 0.0032
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p002_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p002_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            7,
+            1017,
+            0
+          ],
+          "activity": 0.0001
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            5,
+            1019,
+            0
+          ],
+          "activity": 0.0004
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p002_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p002_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            3,
+            1021,
+            0
+          ],
+          "activity": 0.0001
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p002_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p002_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test_ood",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            575,
+            437,
+            12
+          ],
+          "activity": 0.0195
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            819,
+            201,
+            4
+          ],
+          "activity": 0.0657
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p002_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p002_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test_ood",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            5,
+            1018,
+            1
+          ],
+          "activity": 0.0004
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            10,
+            1014,
+            0
+          ],
+          "activity": 0.0004
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p002_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p002_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            743,
+            237,
+            44
+          ],
+          "activity": 0.0434
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            700,
+            309,
+            15
+          ],
+          "activity": 0.0297
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p002_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p002_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            50,
+            971,
+            3
+          ],
+          "activity": 0.0027
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            66,
+            957,
+            1
+          ],
+          "activity": 0.0043
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p005_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p005_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            735,
+            226,
+            63
+          ],
+          "activity": 0.0943
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p005_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p005_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "uniform",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p005_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p005_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            680,
+            327,
+            17
+          ],
+          "activity": 0.1071
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            728,
+            258,
+            38
+          ],
+          "activity": 0.1177
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p005_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p005_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            2,
+            1022,
+            0
+          ],
+          "activity": 0.0002
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            1,
+            1023,
+            0
+          ],
+          "activity": 0.0004
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p005_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p005_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            727,
+            254,
+            43
+          ],
+          "activity": 0.1068
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            749,
+            241,
+            34
+          ],
+          "activity": 0.1132
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_mo_p005_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_mo_p005_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            20,
+            1001,
+            3
+          ],
+          "activity": 0.0026
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            24,
+            1000,
+            0
+          ],
+          "activity": 0.0027
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p0005_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p0005_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            301,
+            723,
+            0
+          ],
+          "activity": 0.0013
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            278,
+            746,
+            0
+          ],
+          "activity": 0.0017
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p0005_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p0005_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            148,
+            876,
+            0
+          ],
+          "activity": 0.0007
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            156,
+            868,
+            0
+          ],
+          "activity": 0.0007
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p0005_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p0005_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            794,
+            228,
+            2
+          ],
+          "activity": 0.0044
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            697,
+            327,
+            0
+          ],
+          "activity": 0.0057
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p0005_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p0005_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            165,
+            859,
+            0
+          ],
+          "activity": 0.0012
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            157,
+            867,
+            0
+          ],
+          "activity": 0.0005
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p0005_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p0005_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            690,
+            332,
+            2
+          ],
+          "activity": 0.0143
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            742,
+            282,
+            0
+          ],
+          "activity": 0.0149
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p0005_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p0005_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            246,
+            778,
+            0
+          ],
+          "activity": 0.0023
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            239,
+            784,
+            1
+          ],
+          "activity": 0.0035
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p001_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p001_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            64,
+            960,
+            0
+          ],
+          "activity": 0.0005
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            70,
+            954,
+            0
+          ],
+          "activity": 0.0005
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p001_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p001_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            39,
+            985,
+            0
+          ],
+          "activity": 0.0005
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            45,
+            979,
+            0
+          ],
+          "activity": 0.0005
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p001_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p001_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            826,
+            168,
+            30
+          ],
+          "activity": 0.0663
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            864,
+            159,
+            1
+          ],
+          "activity": 0.0494
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p001_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p001_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            47,
+            977,
+            0
+          ],
+          "activity": 0.0002
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            62,
+            962,
+            0
+          ],
+          "activity": 0.0009
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p001_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p001_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test_ood",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            748,
+            275,
+            1
+          ],
+          "activity": 0.0217
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            681,
+            325,
+            18
+          ],
+          "activity": 0.0271
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p001_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p001_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test_ood",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            140,
+            884,
+            0
+          ],
+          "activity": 0.0026
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            112,
+            912,
+            0
+          ],
+          "activity": 0.0039
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p002_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p002_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            8,
+            1016,
+            0
+          ],
+          "activity": 0.0
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            11,
+            1013,
+            0
+          ],
+          "activity": 0.0002
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p002_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p002_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            4,
+            1020,
+            0
+          ],
+          "activity": 0.0001
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            3,
+            1021,
+            0
+          ],
+          "activity": 0.0001
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p002_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p002_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            426,
+            597,
+            1
+          ],
+          "activity": 0.0167
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            586,
+            380,
+            58
+          ],
+          "activity": 0.0474
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p002_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p002_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            9,
+            1015,
+            0
+          ],
+          "activity": 0.0007
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            8,
+            1016,
+            0
+          ],
+          "activity": 0.0005
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p002_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p002_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            649,
+            365,
+            10
+          ],
+          "activity": 0.0311
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            705,
+            293,
+            26
+          ],
+          "activity": 0.0552
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p002_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p002_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            49,
+            974,
+            1
+          ],
+          "activity": 0.0028
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            47,
+            975,
+            2
+          ],
+          "activity": 0.0024
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p005_q0_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p005_q0_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "uniform",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p005_q0_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p005_q0_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "uniform",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p005_q00001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p005_q00001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            554,
+            470,
+            0
+          ],
+          "activity": 0.0878
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            600,
+            415,
+            9
+          ],
+          "activity": 0.0926
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p005_q00001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p005_q00001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            4,
+            1020,
+            0
+          ],
+          "activity": 0.0003
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024,
+            0
+          ],
+          "activity": 0.0001
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p005_q0001_k1",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p005_q0001_k1.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            583,
+            416,
+            25
+          ],
+          "activity": 0.097
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            588,
+            408,
+            28
+          ],
+          "activity": 0.082
+        }
+      ]
+    },
+    {
+      "rule_id": "n_ff_vo_p005_q0001_k2",
+      "origin": "native",
+      "kind": "forest_fire",
+      "family": "forest_fire",
+      "path": "forest_fire/n_ff_vo_p005_q0001_k2.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": true,
+      "init_densities": {
+        "0": 0.45,
+        "1": 0.5,
+        "2": 0.05
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "stochastic",
+      "screen": [
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            21,
+            1001,
+            2
+          ],
+          "activity": 0.0031
+        },
+        {
+          "bucket": "stochastic",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            20,
+            1003,
+            1
+          ],
+          "activity": 0.0027
+        }
+      ]
+    },
+    {
+      "rule_id": "n_life",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_life.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.35
+      },
+      "split": "train",
+      "notes": "canonical form equals custom rule c_game_of_life",
+      "bucket": "complex",
+      "screen": [
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            996,
+            28
+          ],
+          "activity": 0.0104
+        },
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            927,
+            97
+          ],
+          "activity": 0.1197
+        }
+      ]
+    },
+    {
+      "rule_id": "n_life_fixed",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_life_fixed.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "fixed",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.3
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "complex",
+      "screen": [
+        {
+          "bucket": "periodic",
+          "transient": 185,
+          "period": 3,
+          "steps_run": 188,
+          "final_uniform": false,
+          "final_counts": [
+            942,
+            82
+          ],
+          "activity": 0.0321
+        },
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            980,
+            44
+          ],
+          "activity": 0.0177
+        }
+      ]
+    },
+    {
+      "rule_id": "n_life_reflective",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_life_reflective.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "reflective",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.3
+      },
+      "split": "val",
+      "notes": "",
+      "bucket": "periodic",
+      "screen": [
+        {
+          "bucket": "periodic",
+          "transient": 195,
+          "period": 2,
+          "steps_run": 197,
+          "final_uniform": false,
+          "final_counts": [
+            1002,
+            22
+          ],
+          "activity": 0.0187
+        },
+        {
+          "bucket": "periodic",
+          "transient": 109,
+          "period": 2,
+          "steps_run": 111,
+          "final_uniform": false,
+          "final_counts": [
+            966,
+            58
+          ],
+          "activity": 0.0395
+        }
+      ]
+    },
+    {
+      "rule_id": "n_life_von_neumann",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_life_von_neumann.json",
+      "num_states": 2,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.3
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "fixed_point",
+      "screen": [
+        {
+          "bucket": "fixed_point",
+          "transient": 5,
+          "period": 1,
+          "steps_run": 6,
+          "final_uniform": false,
+          "final_counts": [
+            975,
+            49
+          ],
+          "activity": 0.089
+        },
+        {
+          "bucket": "fixed_point",
+          "transient": 6,
+          "period": 1,
+          "steps_run": 7,
+          "final_uniform": false,
+          "final_counts": [
+            994,
+            30
+          ],
+          "activity": 0.0579
+        }
+      ]
+    },
+    {
+      "rule_id": "n_highlife",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_highlife.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.35
+      },
+      "split": "train",
+      "notes": "canonical form equals custom rule c_highlife",
+      "bucket": "complex",
+      "screen": [
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            986,
+            38
+          ],
+          "activity": 0.016
+        },
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            881,
+            143
+          ],
+          "activity": 0.1218
+        }
+      ]
+    },
+    {
+      "rule_id": "n_seeds",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_seeds.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.05
+      },
+      "split": "train",
+      "notes": "canonical form equals custom rule c_seeds",
+      "bucket": "complex",
+      "screen": [
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            808,
+            216
+          ],
+          "activity": 0.4188
+        },
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            812,
+            212
+          ],
+          "activity": 0.425
+        }
+      ]
+    },
+    {
+      "rule_id": "n_day_night",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_day_night.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.5
+      },
+      "split": "test_ood",
+      "notes": "canonical form equals custom rule c_day_and_night",
+      "bucket": "periodic",
+      "screen": [
+        {
+          "bucket": "uniform",
+          "transient": 212,
+          "period": 1,
+          "steps_run": 213,
+          "final_uniform": true,
+          "final_counts": [
+            0,
+            1024
+          ],
+          "activity": 0.0142
+        },
+        {
+          "bucket": "periodic",
+          "transient": 143,
+          "period": 16,
+          "steps_run": 159,
+          "final_uniform": false,
+          "final_counts": [
+            1010,
+            14
+          ],
+          "activity": 0.0117
+        }
+      ]
+    },
+    {
+      "rule_id": "n_life_without_death",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_life_without_death.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.1
+      },
+      "split": "train",
+      "notes": "canonical form equals custom rule c_life_without_death",
+      "bucket": "fixed_point",
+      "screen": [
+        {
+          "bucket": "fixed_point",
+          "transient": 22,
+          "period": 1,
+          "steps_run": 23,
+          "final_uniform": false,
+          "final_counts": [
+            243,
+            781
+          ],
+          "activity": 0.0248
+        },
+        {
+          "bucket": "fixed_point",
+          "transient": 21,
+          "period": 1,
+          "steps_run": 22,
+          "final_uniform": false,
+          "final_counts": [
+            242,
+            782
+          ],
+          "activity": 0.021
+        }
+      ]
+    },
+    {
+      "rule_id": "n_maze",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_maze.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.1
+      },
+      "split": "train",
+      "notes": "canonical form equals custom rule c_maze",
+      "bucket": "fixed_point",
+      "screen": [
+        {
+          "bucket": "fixed_point",
+          "transient": 33,
+          "period": 1,
+          "steps_run": 34,
+          "final_uniform": false,
+          "final_counts": [
+            473,
+            551
+          ],
+          "activity": 0.0089
+        },
+        {
+          "bucket": "fixed_point",
+          "transient": 30,
+          "period": 1,
+          "steps_run": 31,
+          "final_uniform": false,
+          "final_counts": [
+            470,
+            554
+          ],
+          "activity": 0.0157
+        }
+      ]
+    },
+    {
+      "rule_id": "n_2x2",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_2x2.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.3
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "complex",
+      "screen": [
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            860,
+            164
+          ],
+          "activity": 0.158
+        },
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            736,
+            288
+          ],
+          "activity": 0.3149
+        }
+      ]
+    },
+    {
+      "rule_id": "n_morley",
+      "origin": "native",
+      "kind": "lifelike",
+      "family": "lifelike",
+      "path": "lifelike/n_morley.json",
+      "num_states": 2,
+      "neighborhood": "moore",
+      "boundary": "fixed",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.3
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "periodic",
+      "screen": [
+        {
+          "bucket": "periodic",
+          "transient": 82,
+          "period": 2,
+          "steps_run": 84,
+          "final_uniform": false,
+          "final_counts": [
+            1016,
+            8
+          ],
+          "activity": 0.0215
+        },
+        {
+          "bucket": "periodic",
+          "transient": 54,
+          "period": 4,
+          "steps_run": 58,
+          "final_uniform": false,
+          "final_counts": [
+            1019,
+            5
+          ],
+          "activity": 0.0134
+        }
+      ]
+    },
+    {
+      "rule_id": "n_brians_brain",
+      "origin": "native",
+      "kind": "generations",
+      "family": "generations",
+      "path": "generations/n_brians_brain.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.3
+      },
+      "split": "train",
+      "notes": "canonical form equals custom rule c_brians_brain",
+      "bucket": "periodic",
+      "screen": [
+        {
+          "bucket": "uniform",
+          "transient": 215,
+          "period": 1,
+          "steps_run": 216,
+          "final_uniform": true,
+          "final_counts": [
+            1024,
+            0,
+            0
+          ],
+          "activity": 0.0161
+        },
+        {
+          "bucket": "periodic",
+          "transient": 78,
+          "period": 32,
+          "steps_run": 110,
+          "final_uniform": false,
+          "final_counts": [
+            991,
+            17,
+            16
+          ],
+          "activity": 0.0483
+        }
+      ]
+    },
+    {
+      "rule_id": "n_brians_brain_fixed",
+      "origin": "native",
+      "kind": "generations",
+      "family": "generations",
+      "path": "generations/n_brians_brain_fixed.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "fixed",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.15,
+        "2": 0.15
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "uniform",
+      "screen": [
+        {
+          "bucket": "uniform",
+          "transient": 36,
+          "period": 1,
+          "steps_run": 37,
+          "final_uniform": true,
+          "final_counts": [
+            1024,
+            0,
+            0
+          ],
+          "activity": 0.0186
+        },
+        {
+          "bucket": "uniform",
+          "transient": 64,
+          "period": 1,
+          "steps_run": 65,
+          "final_uniform": true,
+          "final_counts": [
+            1024,
+            0,
+            0
+          ],
+          "activity": 0.007
+        }
+      ]
+    },
+    {
+      "rule_id": "n_star_wars",
+      "origin": "native",
+      "kind": "generations",
+      "family": "generations",
+      "path": "generations/n_star_wars.json",
+      "num_states": 4,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "1": 0.3
+      },
+      "split": "test_ood",
+      "notes": "canonical form equals custom rule c_star_wars",
+      "bucket": "fixed_point",
+      "screen": [
+        {
+          "bucket": "fixed_point",
+          "transient": 96,
+          "period": 1,
+          "steps_run": 97,
+          "final_uniform": false,
+          "final_counts": [
+            1019,
+            5,
+            0,
+            0
+          ],
+          "activity": 0.0441
+        },
+        {
+          "bucket": "fixed_point",
+          "transient": 95,
+          "period": 1,
+          "steps_run": 96,
+          "final_uniform": false,
+          "final_counts": [
+            1009,
+            15,
+            0,
+            0
+          ],
+          "activity": 0.0134
+        }
+      ]
+    },
+    {
+      "rule_id": "n_frogs",
+      "origin": "native",
+      "kind": "generations",
+      "family": "generations",
+      "path": "generations/n_frogs.json",
+      "num_states": 3,
+      "neighborhood": "moore",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.15,
+        "2": 0.15
+      },
+      "split": "train",
+      "notes": "",
+      "bucket": "periodic",
+      "screen": [
+        {
+          "bucket": "periodic",
+          "transient": 91,
+          "period": 6,
+          "steps_run": 97,
+          "final_uniform": false,
+          "final_counts": [
+            998,
+            24,
+            2
+          ],
+          "activity": 0.0241
+        },
+        {
+          "bucket": "fixed_point",
+          "transient": 70,
+          "period": 1,
+          "steps_run": 71,
+          "final_uniform": false,
+          "final_counts": [
+            1010,
+            14,
+            0
+          ],
+          "activity": 0.0212
+        }
+      ]
+    },
+    {
+      "rule_id": "n_spirals_like",
+      "origin": "native",
+      "kind": "generations",
+      "family": "generations",
+      "path": "generations/n_spirals_like.json",
+      "num_states": 5,
+      "neighborhood": "moore",
+      "boundary": "reflective",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.7,
+        "1": 0.075,
+        "2": 0.075,
+        "3": 0.075,
+        "4": 0.075
+      },
+      "split": "test",
+      "notes": "",
+      "bucket": "complex",
+      "screen": [
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            599,
+            86,
+            167,
+            2,
+            170
+          ],
+          "activity": 0.4216
+        },
+        {
+          "bucket": "complex",
+          "transient": null,
+          "period": null,
+          "steps_run": 256,
+          "final_uniform": false,
+          "final_counts": [
+            677,
+            114,
+            70,
+            82,
+            81
+          ],
+          "activity": 0.4185
+        }
+      ]
+    },
+    {
+      "rule_id": "n_lt_RR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RR.json",
+      "num_states": 2,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.05
+      },
+      "split": "train",
+      "notes": "mirror group LL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RL.json",
+      "num_states": 2,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.05
+      },
+      "split": "train",
+      "notes": "mirror group LR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LR.json",
+      "num_states": 2,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.05
+      },
+      "split": "train",
+      "notes": "mirror group LR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LL.json",
+      "num_states": 2,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.05
+      },
+      "split": "train",
+      "notes": "mirror group LL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RRR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RRR.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LLL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RRL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RRL.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LLR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLR.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "val",
+      "notes": "mirror group LRL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLL.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LRR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LRR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LRR.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LRR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LRL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LRL.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "val",
+      "notes": "mirror group LRL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LLR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LLR.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LLR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LLL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LLL.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LLL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RRRR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RRRR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "val",
+      "notes": "mirror group LLLL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RRRL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RRRL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LLLR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RRLR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RRLR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "train",
+      "notes": "mirror group LLRL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RRLL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RRLL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "train",
+      "notes": "mirror group LLRR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLRR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLRR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LRLL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLRL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLRL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test",
+      "notes": "mirror group LRLR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLLR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLLR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LRRL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLLL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLLL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LRRR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LRRR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LRRR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LRRR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LRRL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LRRL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LRRL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LRLR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LRLR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test",
+      "notes": "mirror group LRLR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LRLL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LRLL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LRLL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LLRR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LLRR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "train",
+      "notes": "mirror group LLRR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LLRL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LLRL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "train",
+      "notes": "mirror group LLRL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LLLR",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LLLR.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "test_ood",
+      "notes": "mirror group LLLR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LLLL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LLLL.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "val",
+      "notes": "mirror group LLLL",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RN",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RN.json",
+      "num_states": 2,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.05
+      },
+      "split": "test",
+      "notes": "mirror group LN",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_LU",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_LU.json",
+      "num_states": 2,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.05
+      },
+      "split": "train",
+      "notes": "mirror group LU",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLN",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLN.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LRN",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RLU",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RLU.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group LRU",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_NRL",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_NRL.json",
+      "num_states": 3,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.95,
+        "1": 0.025,
+        "2": 0.025
+      },
+      "split": "train",
+      "notes": "mirror group NLR",
+      "bucket": "agent",
+      "screen": []
+    },
+    {
+      "rule_id": "n_lt_RRLN",
+      "origin": "native",
+      "kind": "langton",
+      "family": "langton",
+      "path": "langton/n_lt_RRLN.json",
+      "num_states": 4,
+      "neighborhood": "von_neumann",
+      "boundary": "toroidal",
+      "stochastic": false,
+      "init_densities": {
+        "0": 0.949999,
+        "1": 0.016667,
+        "2": 0.016667,
+        "3": 0.016667
+      },
+      "split": "train",
+      "notes": "mirror group LLRN",
+      "bucket": "agent",
+      "screen": []
+    }
+  ]
+}

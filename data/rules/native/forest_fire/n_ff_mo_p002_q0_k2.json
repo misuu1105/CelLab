@@ -1,0 +1,17 @@
+{
+  "name": "Forest fire p=0.02 q=0.0 k=2 moore",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 3,
+  "state_names": [
+    "EMPTY",
+    "TREE",
+    "FIRE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "forest_fire",
+  "p_growth": 0.02,
+  "p_lightning": 0.0,
+  "min_fire_neighbors": 2,
+  "seed": null
+}

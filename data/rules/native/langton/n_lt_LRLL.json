@@ -1,0 +1,17 @@
+{
+  "name": "Langton LRLL",
+  "boundary": "toroidal",
+  "neighborhood": "von_neumann",
+  "num_states": 4,
+  "state_names": [
+    "STATE_0",
+    "STATE_1",
+    "STATE_2",
+    "STATE_3"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "langton",
+  "turn_rules": "LRLL",
+  "default_direction": 0,
+  "border_policy": "wrap"
+}

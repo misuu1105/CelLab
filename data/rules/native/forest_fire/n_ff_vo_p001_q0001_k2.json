@@ -1,0 +1,17 @@
+{
+  "name": "Forest fire p=0.01 q=0.001 k=2 von_neumann",
+  "boundary": "toroidal",
+  "neighborhood": "von_neumann",
+  "num_states": 3,
+  "state_names": [
+    "EMPTY",
+    "TREE",
+    "FIRE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "forest_fire",
+  "p_growth": 0.01,
+  "p_lightning": 0.001,
+  "min_fire_neighbors": 2,
+  "seed": null
+}

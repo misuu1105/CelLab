@@ -1,0 +1,20 @@
+{
+  "name": "n_highlife",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 2,
+  "state_names": [
+    "DEAD",
+    "ALIVE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "lifelike",
+  "birth": [
+    3,
+    6
+  ],
+  "survival": [
+    2,
+    3
+  ]
+}

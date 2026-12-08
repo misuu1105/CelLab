@@ -1,0 +1,26 @@
+{
+  "name": "n_life_without_death",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 2,
+  "state_names": [
+    "DEAD",
+    "ALIVE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "lifelike",
+  "birth": [
+    3
+  ],
+  "survival": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

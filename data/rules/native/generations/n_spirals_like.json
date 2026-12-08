@@ -1,0 +1,23 @@
+{
+  "name": "n_spirals_like",
+  "boundary": "reflective",
+  "neighborhood": "moore",
+  "num_states": 5,
+  "state_names": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "generations",
+  "birth": [
+    2,
+    3,
+    4
+  ],
+  "survival": [
+    2
+  ]
+}

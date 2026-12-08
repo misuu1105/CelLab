@@ -1,0 +1,15 @@
+{
+  "name": "Langton RL",
+  "boundary": "toroidal",
+  "neighborhood": "von_neumann",
+  "num_states": 2,
+  "state_names": [
+    "WHITE",
+    "BLACK"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "langton",
+  "turn_rules": "RL",
+  "default_direction": 0,
+  "border_policy": "wrap"
+}

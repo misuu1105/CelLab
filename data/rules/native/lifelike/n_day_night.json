@@ -1,0 +1,25 @@
+{
+  "name": "n_day_night",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 2,
+  "state_names": [
+    "DEAD",
+    "ALIVE"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "lifelike",
+  "birth": [
+    8,
+    3,
+    6,
+    7
+  ],
+  "survival": [
+    3,
+    4,
+    6,
+    7,
+    8
+  ]
+}

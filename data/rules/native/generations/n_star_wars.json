@@ -1,0 +1,22 @@
+{
+  "name": "n_star_wars",
+  "boundary": "toroidal",
+  "neighborhood": "moore",
+  "num_states": 4,
+  "state_names": [
+    "S0",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "fixed_boundary_state": 0,
+  "kind": "generations",
+  "birth": [
+    2
+  ],
+  "survival": [
+    3,
+    4,
+    5
+  ]
+}
