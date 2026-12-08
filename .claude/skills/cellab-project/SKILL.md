@@ -5,7 +5,7 @@ description: Course requirements, hard constraints, deliverable schedule (L3, L6
 
 # CelLab project guide
 
-CelLab turns natural-language descriptions of cellular automata into executable rules, simulates them, and answers five analytical questions (Q1–Q5). A deterministic NumPy engine is the ground-truth oracle. In Lab 11 it also produces the training data for PyTorch models that answer the same questions.
+CelLab turns natural-language descriptions of cellular automata into executable rules, simulates them, and answers five analytical questions (Q1–Q5). PyTorch models answer all five questions (from Lab 11 on). This is deliberate for an AI course, even where exact computation is better. A deterministic NumPy engine is the ground-truth oracle: it produces the training data and, for any AI answer, deterministically computes the exact answer shown alongside it as a correct/incorrect check, so the professor can verify the model. See `references/ai-plan.md` → "Design stance".
 
 - **Team:** Acasandrei Mihai (engine, math, AI/ML models) and Danila Emanuel (NLP parser, Streamlit GUI, integration).
 - **Stack:** Python 3.11+, NumPy and SciPy, Pydantic v2, Streamlit, and later PyTorch, scikit-learn, Lark or spaCy, and optionally an LLM for NL parsing.

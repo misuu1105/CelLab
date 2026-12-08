@@ -1,6 +1,20 @@
 # Planned AI suite for Q1–Q5 (Lab 11)
 
-The deterministic engine (Lab 6) is the **ground-truth oracle and dataset generator**. The PyTorch models are the main inference path, and the oracle checks them live. The goal is to show where a neural shortcut beats step-by-step simulation, which relates to Wolfram's idea of computational irreducibility.
+The deterministic engine (Lab 6) is the **ground-truth oracle and dataset generator**. The PyTorch models are the inference path for **all five questions**, and the oracle checks them live. The analysis then shows where a neural shortcut beats step-by-step simulation and where it cannot, which relates to Wolfram's idea of computational irreducibility.
+
+## Design stance: AI answers every question
+
+This is an AI-course project, so every question Q1–Q5 is answered by a trained model, **including the ones where the oracle is clearly the better tool**. We know this and chose it on purpose. The model's answer is the primary one. The oracle labels the training data, and for every AI answer the system can also run the automaton deterministically and show the oracle's exact answer next to it, with a correct/incorrect verdict, so the professor can check the model.
+
+| Q | Why the oracle is better | What we report instead |
+| --- | --- | --- |
+| Q1 | Exact; with the cycle fast-forward, cost stops growing with N once T+L steps are simulated | Per-cell accuracy vs. N; inference time vs. oracle time as N grows |
+| Q2 | Exact detection of a fixed point by hashing | Stable/not-stable F1; MAE on `t_stable` |
+| Q3 | Exact search over the trajectory up to the cycle | Occurrence F1; MAE on `t_hit` |
+| Q4 | Exact count once Q1 is known | Count MAE / relative error |
+| Q5 | Exact `(T, L)` from hashing in O(T+L) steps, no approximation possible to beat | Regime accuracy; MAE on `log(1+T)`, `log(1+L)` |
+
+The honest result to present: models can be faster for large N and give useful answers on structured rules, while chaotic rules and long transients show the limits (computational irreducibility). The oracle's exact answer and the verdict are always shown next to the model's answer (GUI and CLI), not only when the model is wrong.
 
 ## Conditioned input
 
