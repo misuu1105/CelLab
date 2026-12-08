@@ -1,0 +1,575 @@
+{
+  "family": "clause",
+  "best_epoch": 14,
+  "epochs_run": 21,
+  "train_minutes": 36.34249379723333,
+  "args": {
+    "family": "clause",
+    "data": "/Users/mihai/General/IA/CelLab/data/datasets/lab11_v2",
+    "out": null,
+    "models": "/Users/mihai/General/IA/CelLab/models",
+    "epochs": 30,
+    "seed": 0,
+    "batch_size": 64,
+    "workers": 4,
+    "lr": 0.001,
+    "patience": 8,
+    "time_budget": 35.0,
+    "eval_queries": 512,
+    "device": null
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 0.7374294773836639,
+      "val_det_acc": 0.7430953270252324,
+      "train_s": 109.79161962505896
+    },
+    {
+      "epoch": 1,
+      "loss": 0.5924020595302331,
+      "val_det_acc": 0.759734499501992,
+      "train_s": 104.38409645901993
+    },
+    {
+      "epoch": 2,
+      "loss": 0.5653784970733777,
+      "val_det_acc": 0.7472901363296812,
+      "train_s": 104.03022591699846
+    },
+    {
+      "epoch": 3,
+      "loss": 0.5474584485428774,
+      "val_det_acc": 0.7506763311337982,
+      "train_s": 103.59459012490697
+    },
+    {
+      "epoch": 4,
+      "loss": 0.539526127300654,
+      "val_det_acc": 0.7627633995268924,
+      "train_s": 103.65452633297537
+    },
+    {
+      "epoch": 5,
+      "loss": 0.5327760579386764,
+      "val_det_acc": 0.7545851749252988,
+      "train_s": 103.47871479101013
+    },
+    {
+      "epoch": 6,
+      "loss": 0.5287854810439246,
+      "val_det_acc": 0.7481311732237715,
+      "train_s": 103.86364408303052
+    },
+    {
+      "epoch": 7,
+      "loss": 0.5234710137165887,
+      "val_det_acc": 0.7497224643094289,
+      "train_s": 103.82698266697116
+    },
+    {
+      "epoch": 8,
+      "loss": 0.5182805911274599,
+      "val_det_acc": 0.7608018447045153,
+      "train_s": 104.97333158308174
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5127671547124812,
+      "val_det_acc": 0.750789161064077,
+      "train_s": 102.88558991707396
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5128430326925345,
+      "val_det_acc": 0.7659518177290837,
+      "train_s": 102.82510112505406
+    },
+    {
+      "epoch": 11,
+      "loss": 0.5090271696404628,
+      "val_det_acc": 0.7592682654797477,
+      "train_s": 102.76117112499196
+    },
+    {
+      "epoch": 12,
+      "loss": 0.5041591426319391,
+      "val_det_acc": 0.7707645978585658,
+      "train_s": 103.59378883300815
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5044197862711121,
+      "val_det_acc": 0.7659751618525896,
+      "train_s": 103.39009470795281
+    },
+    {
+      "epoch": 14,
+      "loss": 0.4995327820001809,
+      "val_det_acc": 0.7708599196962151,
+      "train_s": 102.46447229199111
+    },
+    {
+      "epoch": 15,
+      "loss": 0.4979901505617802,
+      "val_det_acc": 0.7678524184511952,
+      "train_s": 103.30149504204746
+    },
+    {
+      "epoch": 16,
+      "loss": 0.4956498492148615,
+      "val_det_acc": 0.7662235173887783,
+      "train_s": 103.79292329202872
+    },
+    {
+      "epoch": 17,
+      "loss": 0.49236712519549203,
+      "val_det_acc": 0.7608634472526561,
+      "train_s": 103.46031129197218
+    },
+    {
+      "epoch": 18,
+      "loss": 0.49179274757062236,
+      "val_det_acc": 0.7672026736802788,
+      "train_s": 103.75084737502038
+    },
+    {
+      "epoch": 19,
+      "loss": 0.48954586496800623,
+      "val_det_acc": 0.7633191193559097,
+      "train_s": 103.24753279204015
+    },
+    {
+      "epoch": 20,
+      "loss": 0.4877326058502421,
+      "val_det_acc": 0.7585737778054449,
+      "train_s": 103.44206066604238
+    }
+  ],
+  "quick_eval_test": {
+    "n_queries": 512,
+    "k": 4,
+    "methods": {
+      "pipeline": {
+        "all": {
+          "n": 512,
+          "det_cell_acc": 0.9783256649971008,
+          "det_grid_acc": 0.8438356164383561,
+          "stoch_nll": 0.41632843017578125,
+          "stoch_brier": 0.22167107462882996,
+          "stoch_count_err": 53.576114654541016,
+          "stoch_cell_acc": 0.8205118179321289
+        },
+        "deterministic": {
+          "n": 365,
+          "det_cell_acc": 0.9783256649971008,
+          "det_grid_acc": 0.8438356164383561
+        },
+        "stochastic": {
+          "n": 147,
+          "stoch_nll": 0.41632843017578125,
+          "stoch_brier": 0.22167107462882996,
+          "stoch_count_err": 53.576114654541016,
+          "stoch_cell_acc": 0.8205118179321289
+        },
+        "N=1": {
+          "n": 37,
+          "det_cell_acc": 1.0,
+          "det_grid_acc": 1.0,
+          "stoch_nll": 0.0007360870367847383,
+          "stoch_brier": 0.0,
+          "stoch_count_err": 0.0,
+          "stoch_cell_acc": 1.0
+        },
+        "N=1|deterministic": {
+          "n": 28,
+          "det_cell_acc": 1.0,
+          "det_grid_acc": 1.0
+        },
+        "N=1|stochastic": {
+          "n": 9,
+          "stoch_nll": 0.0007360870367847383,
+          "stoch_brier": 0.0,
+          "stoch_count_err": 0.0,
+          "stoch_cell_acc": 1.0
+        },
+        "N=2-8": {
+          "n": 92,
+          "det_cell_acc": 0.999908447265625,
+          "det_grid_acc": 0.984375,
+          "stoch_nll": 0.08064762502908707,
+          "stoch_brier": 0.044501714408397675,
+          "stoch_count_err": 4.412351131439209,
+          "stoch_cell_acc": 0.9664481282234192
+        },
+        "N=2-8|deterministic": {
+          "n": 64,
+          "det_cell_acc": 0.999908447265625,
+          "det_grid_acc": 0.984375
+        },
+        "N=2-8|stochastic": {
+          "n": 28,
+          "stoch_nll": 0.08064762502908707,
+          "stoch_brier": 0.044501714408397675,
+          "stoch_count_err": 4.412351131439209,
+          "stoch_cell_acc": 0.9664481282234192
+        },
+        "N=9-64": {
+          "n": 127,
+          "det_cell_acc": 0.9909121990203857,
+          "det_grid_acc": 0.9176470588235294,
+          "stoch_nll": 0.38249093294143677,
+          "stoch_brier": 0.20315715670585632,
+          "stoch_count_err": 36.540775299072266,
+          "stoch_cell_acc": 0.8457496166229248
+        },
+        "N=9-64|deterministic": {
+          "n": 85,
+          "det_cell_acc": 0.9909121990203857,
+          "det_grid_acc": 0.9176470588235294
+        },
+        "N=9-64|stochastic": {
+          "n": 42,
+          "stoch_nll": 0.38249093294143677,
+          "stoch_brier": 0.20315715670585632,
+          "stoch_count_err": 36.540775299072266,
+          "stoch_cell_acc": 0.8457496166229248
+        },
+        "N=65-1024": {
+          "n": 189,
+          "det_cell_acc": 0.9570958018302917,
+          "det_grid_acc": 0.768595041322314,
+          "stoch_nll": 0.6304544806480408,
+          "stoch_brier": 0.33539703488349915,
+          "stoch_count_err": 91.43280029296875,
+          "stoch_cell_acc": 0.721076488494873
+        },
+        "N=65-1024|deterministic": {
+          "n": 121,
+          "det_cell_acc": 0.9570958018302917,
+          "det_grid_acc": 0.768595041322314
+        },
+        "N=65-1024|stochastic": {
+          "n": 68,
+          "stoch_nll": 0.6304544806480408,
+          "stoch_brier": 0.33539703488349915,
+          "stoch_count_err": 91.43280029296875,
+          "stoch_cell_acc": 0.721076488494873
+        },
+        "N=far": {
+          "n": 67,
+          "det_cell_acc": 0.9710237979888916,
+          "det_grid_acc": 0.6865671641791045
+        },
+        "N=far|deterministic": {
+          "n": 67,
+          "det_cell_acc": 0.9710237979888916,
+          "det_grid_acc": 0.6865671641791045
+        },
+        "regime=fixed_point": {
+          "n": 115,
+          "det_cell_acc": 0.992314875125885,
+          "det_grid_acc": 0.8521739130434782
+        },
+        "regime=periodic": {
+          "n": 137,
+          "det_cell_acc": 0.9672245383262634,
+          "det_grid_acc": 0.7372262773722628
+        },
+        "regime=no_cycle_within_limit": {
+          "n": 113,
+          "det_cell_acc": 0.9775477051734924,
+          "det_grid_acc": 0.9646017699115044
+        },
+        "regime=stochastic_no_exact_cycle": {
+          "n": 147,
+          "stoch_nll": 0.41632843017578125,
+          "stoch_brier": 0.22167107462882996,
+          "stoch_count_err": 53.576114654541016,
+          "stoch_cell_acc": 0.8205118179321289
+        },
+        "seconds_per_query": 0.8522495907386656
+      },
+      "jump": {
+        "all": {
+          "n": 512,
+          "det_cell_acc": 0.7713479399681091,
+          "det_grid_acc": 0.3013698630136986,
+          "stoch_nll": 0.5592745542526245,
+          "stoch_brier": 0.2827755808830261,
+          "stoch_count_err": 66.53654479980469,
+          "stoch_cell_acc": 0.7729591727256775
+        },
+        "deterministic": {
+          "n": 365,
+          "det_cell_acc": 0.7713479399681091,
+          "det_grid_acc": 0.3013698630136986
+        },
+        "stochastic": {
+          "n": 147,
+          "stoch_nll": 0.5592745542526245,
+          "stoch_brier": 0.2827755808830261,
+          "stoch_count_err": 66.53654479980469,
+          "stoch_cell_acc": 0.7729591727256775
+        },
+        "N=1": {
+          "n": 37,
+          "det_cell_acc": 0.9999302625656128,
+          "det_grid_acc": 0.9642857142857143,
+          "stoch_nll": 0.001666064141318202,
+          "stoch_brier": 0.0003945696516893804,
+          "stoch_count_err": 0.11033878475427628,
+          "stoch_cell_acc": 0.9997829794883728
+        },
+        "N=1|deterministic": {
+          "n": 28,
+          "det_cell_acc": 0.9999302625656128,
+          "det_grid_acc": 0.9642857142857143
+        },
+        "N=1|stochastic": {
+          "n": 9,
+          "stoch_nll": 0.001666064141318202,
+          "stoch_brier": 0.0003945696516893804,
+          "stoch_count_err": 0.11033878475427628,
+          "stoch_cell_acc": 0.9997829794883728
+        },
+        "N=2-8": {
+          "n": 92,
+          "det_cell_acc": 0.87823486328125,
+          "det_grid_acc": 0.53125,
+          "stoch_nll": 0.18698588013648987,
+          "stoch_brier": 0.09093872457742691,
+          "stoch_count_err": 9.131991386413574,
+          "stoch_cell_acc": 0.9366280436515808
+        },
+        "N=2-8|deterministic": {
+          "n": 64,
+          "det_cell_acc": 0.87823486328125,
+          "det_grid_acc": 0.53125
+        },
+        "N=2-8|stochastic": {
+          "n": 28,
+          "stoch_nll": 0.18698588013648987,
+          "stoch_brier": 0.09093872457742691,
+          "stoch_count_err": 9.131991386413574,
+          "stoch_cell_acc": 0.9366280436515808
+        },
+        "N=9-64": {
+          "n": 127,
+          "det_cell_acc": 0.7105123996734619,
+          "det_grid_acc": 0.1411764705882353,
+          "stoch_nll": 0.652258038520813,
+          "stoch_brier": 0.31598377227783203,
+          "stoch_count_err": 69.90351104736328,
+          "stoch_cell_acc": 0.7526041865348816
+        },
+        "N=9-64|deterministic": {
+          "n": 85,
+          "det_cell_acc": 0.7105123996734619,
+          "det_grid_acc": 0.1411764705882353
+        },
+        "N=9-64|stochastic": {
+          "n": 42,
+          "stoch_nll": 0.652258038520813,
+          "stoch_brier": 0.31598377227783203,
+          "stoch_count_err": 69.90351104736328,
+          "stoch_cell_acc": 0.7526041865348816
+        },
+        "N=65-1024": {
+          "n": 189,
+          "det_cell_acc": 0.6875807046890259,
+          "det_grid_acc": 0.15702479338842976,
+          "stoch_nll": 0.7289401888847351,
+          "stoch_brier": 0.37863031029701233,
+          "stoch_count_err": 96.88581085205078,
+          "stoch_cell_acc": 0.688117504119873
+        },
+        "N=65-1024|deterministic": {
+          "n": 121,
+          "det_cell_acc": 0.6875807046890259,
+          "det_grid_acc": 0.15702479338842976
+        },
+        "N=65-1024|stochastic": {
+          "n": 68,
+          "stoch_nll": 0.7289401888847351,
+          "stoch_brier": 0.37863031029701233,
+          "stoch_count_err": 96.88581085205078,
+          "stoch_cell_acc": 0.688117504119873
+        },
+        "N=far": {
+          "n": 67,
+          "det_cell_acc": 0.8021805286407471,
+          "det_grid_acc": 0.26865671641791045
+        },
+        "N=far|deterministic": {
+          "n": 67,
+          "det_cell_acc": 0.8021805286407471,
+          "det_grid_acc": 0.26865671641791045
+        },
+        "regime=fixed_point": {
+          "n": 115,
+          "det_cell_acc": 0.983576774597168,
+          "det_grid_acc": 0.6173913043478261
+        },
+        "regime=periodic": {
+          "n": 137,
+          "det_cell_acc": 0.6960395574569702,
+          "det_grid_acc": 0.10948905109489052
+        },
+        "regime=no_cycle_within_limit": {
+          "n": 113,
+          "det_cell_acc": 0.6466658711433411,
+          "det_grid_acc": 0.21238938053097345
+        },
+        "regime=stochastic_no_exact_cycle": {
+          "n": 147,
+          "stoch_nll": 0.5592745542526245,
+          "stoch_brier": 0.2827755808830261,
+          "stoch_count_err": 66.53654479980469,
+          "stoch_cell_acc": 0.7729591727256775
+        },
+        "seconds_per_query": 0.0007291618658200605
+      },
+      "copy_last": {
+        "all": {
+          "n": 512,
+          "det_cell_acc": 0.7001979947090149,
+          "det_grid_acc": 0.26301369863013696,
+          "stoch_nll": 2.2496442794799805,
+          "stoch_brier": 0.5446827411651611,
+          "stoch_count_err": 94.36093139648438,
+          "stoch_cell_acc": 0.7276586294174194
+        },
+        "deterministic": {
+          "n": 365,
+          "det_cell_acc": 0.7001979947090149,
+          "det_grid_acc": 0.26301369863013696
+        },
+        "stochastic": {
+          "n": 147,
+          "stoch_nll": 2.2496442794799805,
+          "stoch_brier": 0.5446827411651611,
+          "stoch_count_err": 94.36093139648438,
+          "stoch_cell_acc": 0.7276586294174194
+        },
+        "N=1": {
+          "n": 37,
+          "det_cell_acc": 0.7366768717765808,
+          "det_grid_acc": 0.10714285714285714,
+          "stoch_nll": 1.26052987575531,
+          "stoch_brier": 0.2981770932674408,
+          "stoch_count_err": 37.01234436035156,
+          "stoch_cell_acc": 0.8509114384651184
+        },
+        "N=1|deterministic": {
+          "n": 28,
+          "det_cell_acc": 0.7366768717765808,
+          "det_grid_acc": 0.10714285714285714
+        },
+        "N=1|stochastic": {
+          "n": 9,
+          "stoch_nll": 1.26052987575531,
+          "stoch_brier": 0.2981770932674408,
+          "stoch_count_err": 37.01234436035156,
+          "stoch_cell_acc": 0.8509114384651184
+        },
+        "N=2-8": {
+          "n": 92,
+          "det_cell_acc": 0.7075653076171875,
+          "det_grid_acc": 0.328125,
+          "stoch_nll": 0.893945038318634,
+          "stoch_brier": 0.2190290242433548,
+          "stoch_count_err": 16.08254051208496,
+          "stoch_cell_acc": 0.8904854655265808
+        },
+        "N=2-8|deterministic": {
+          "n": 64,
+          "det_cell_acc": 0.7075653076171875,
+          "det_grid_acc": 0.328125
+        },
+        "N=2-8|stochastic": {
+          "n": 28,
+          "stoch_nll": 0.893945038318634,
+          "stoch_brier": 0.2190290242433548,
+          "stoch_count_err": 16.08254051208496,
+          "stoch_cell_acc": 0.8904854655265808
+        },
+        "N=9-64": {
+          "n": 127,
+          "det_cell_acc": 0.6688074469566345,
+          "det_grid_acc": 0.21176470588235294,
+          "stoch_nll": 1.911375641822815,
+          "stoch_brier": 0.4537760317325592,
+          "stoch_count_err": 63.51481628417969,
+          "stoch_cell_acc": 0.7731119990348816
+        },
+        "N=9-64|deterministic": {
+          "n": 85,
+          "det_cell_acc": 0.6688074469566345,
+          "det_grid_acc": 0.21176470588235294
+        },
+        "N=9-64|stochastic": {
+          "n": 42,
+          "stoch_nll": 1.911375641822815,
+          "stoch_brier": 0.4537760317325592,
+          "stoch_count_err": 63.51481628417969,
+          "stoch_cell_acc": 0.7731119990348816
+        },
+        "N=65-1024": {
+          "n": 189,
+          "det_cell_acc": 0.6644821763038635,
+          "det_grid_acc": 0.256198347107438,
+          "stoch_nll": 3.1477153301239014,
+          "stoch_brier": 0.7675493955612183,
+          "stoch_count_err": 153.23545837402344,
+          "stoch_cell_acc": 0.6162253022193909
+        },
+        "N=65-1024|deterministic": {
+          "n": 121,
+          "det_cell_acc": 0.6644821763038635,
+          "det_grid_acc": 0.256198347107438
+        },
+        "N=65-1024|stochastic": {
+          "n": 68,
+          "stoch_nll": 3.1477153301239014,
+          "stoch_brier": 0.7675493955612183,
+          "stoch_count_err": 153.23545837402344,
+          "stoch_cell_acc": 0.6162253022193909
+        },
+        "N=far": {
+          "n": 67,
+          "det_cell_acc": 0.78224116563797,
+          "det_grid_acc": 0.34328358208955223
+        },
+        "N=far|deterministic": {
+          "n": 67,
+          "det_cell_acc": 0.78224116563797,
+          "det_grid_acc": 0.34328358208955223
+        },
+        "regime=fixed_point": {
+          "n": 115,
+          "det_cell_acc": 0.9383746385574341,
+          "det_grid_acc": 0.5739130434782609
+        },
+        "regime=periodic": {
+          "n": 137,
+          "det_cell_acc": 0.6630645394325256,
+          "det_grid_acc": 0.1897810218978102
+        },
+        "regime=no_cycle_within_limit": {
+          "n": 113,
+          "det_cell_acc": 0.5028259754180908,
+          "det_grid_acc": 0.035398230088495575
+        },
+        "regime=stochastic_no_exact_cycle": {
+          "n": 147,
+          "stoch_nll": 2.2496442794799805,
+          "stoch_brier": 0.5446827411651611,
+          "stoch_count_err": 94.36093139648438,
+          "stoch_cell_acc": 0.7276586294174194
+        },
+        "seconds_per_query": 1.3162433560864883e-05
+      }
+    }
+  }
+}

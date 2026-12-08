@@ -1,0 +1,3022 @@
+{
+  "family": "agent",
+  "best_epoch": 0,
+  "epochs_run": 13,
+  "train_minutes": 8.63762436180065,
+  "args": {
+    "family": "agent",
+    "data": "/Users/mihai/General/IA/CelLab/data/datasets/lab11_v2",
+    "out": null,
+    "init_encoder": null,
+    "epochs": 40,
+    "seed": 0,
+    "batch_size": 64,
+    "workers": 3,
+    "otf_batch_size": 64,
+    "otf_workers": 8,
+    "lr": 0.001,
+    "encoder_lr": 0.0002,
+    "weight_decay": 0.0001,
+    "patience": 12,
+    "epoch_repeats": 16,
+    "time_budget": 20.0,
+    "device": null
+  },
+  "regimes": [
+    "fixed_point",
+    "periodic",
+    "no_cycle_within_limit",
+    "stochastic_no_exact_cycle"
+  ],
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 8.967104140080904,
+      "regime": 0.8005848648516756,
+      "period": 1.403928470454718,
+      "T": 1.833044620830103,
+      "T_hinge": 4.767888958516874,
+      "stable": 0.16165722132121263,
+      "val_score": -0.8628621588150662,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 11.961954921483994,
+        "T_mae": 1738148.104232788,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 42.27551049995236
+    },
+    {
+      "epoch": 1,
+      "loss": 6.199383349795091,
+      "regime": 0.5856837994958225,
+      "period": 0.9251921674922893,
+      "T": 1.940483436282528,
+      "T_hinge": 2.7395790289891395,
+      "stable": 0.00844496179764208,
+      "val_score": -1.4634973350912333,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.0,
+        "regime_macro_f1": 0.0,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 14.634973350912333,
+        "T_mae": 150429770.0802626,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 41.49625249998644
+    },
+    {
+      "epoch": 2,
+      "loss": 4.218757245101426,
+      "regime": 0.4469405546000129,
+      "period": 0.19662925342747353,
+      "T": 1.2394528364713646,
+      "T_hinge": 2.3329308354540874,
+      "stable": 0.0028037962650782184,
+      "val_score": -2.1909628082470722,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.296875,
+        "regime_macro_f1": 0.2289156626506024,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 24.198784708976746,
+        "T_mae": 46897629406577.22,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 40.850763457943685
+    },
+    {
+      "epoch": 3,
+      "loss": 2.2437365368792883,
+      "regime": 0.25360809844967563,
+      "period": 0.08244625883372991,
+      "T": 0.449533583057162,
+      "T_hinge": 1.4570276207829778,
+      "stable": 0.0011209797506269656,
+      "val_score": -2.687859410899026,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.09375,
+        "regime_macro_f1": 0.08571428571428572,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 27.735736966133118,
+        "T_mae": 373739803775268.5,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.41236629197374
+    },
+    {
+      "epoch": 4,
+      "loss": 1.5460082002376254,
+      "regime": 0.17516640505116238,
+      "period": 0.023235956277762614,
+      "T": 0.10339179212276481,
+      "T_hinge": 1.2435570916062908,
+      "stable": 0.0006569488660285348,
+      "val_score": -1.8008883982896806,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.0,
+        "regime_macro_f1": 0.0,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 18.008883982896805,
+        "T_mae": 1362804464.5999756,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.14391208393499
+    },
+    {
+      "epoch": 5,
+      "loss": 1.9079910853975697,
+      "regime": 0.25208130380824995,
+      "period": 0.04092438431249129,
+      "T": 0.2865557793472697,
+      "T_hinge": 1.3281393407991058,
+      "stable": 0.00029027952175391346,
+      "val_score": -1.8765449772278469,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 22.0987831056118,
+        "T_mae": 90737768135.75,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.11710775003303
+    },
+    {
+      "epoch": 6,
+      "loss": 1.97307356956758,
+      "regime": 0.24610572818078494,
+      "period": 0.045917518493967545,
+      "T": 0.3991111566689429,
+      "T_hinge": 1.2816826932524379,
+      "stable": 0.000256478394332685,
+      "val_score": -1.8327847878138226,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 21.661181211471558,
+        "T_mae": 38984391418.546875,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.22544504108373
+    },
+    {
+      "epoch": 7,
+      "loss": 0.9515379642896158,
+      "regime": 0.11176622406071003,
+      "period": 0.009531010723884193,
+      "T": 0.25262674995036305,
+      "T_hinge": 0.577495251255306,
+      "stable": 0.00011872784479668266,
+      "val_score": -2.3994092921415966,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 27.327426254749298,
+        "T_mae": 19151731366672.0,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.509145457996055
+    },
+    {
+      "epoch": 8,
+      "loss": 0.07759760854318493,
+      "regime": 0.014072140730460984,
+      "period": 0.002082146959381996,
+      "T": 0.00911460148544345,
+      "T_hinge": 0.05228965866722559,
+      "stable": 3.906172749243284e-05,
+      "val_score": -2.1198326806227366,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 24.5316601395607,
+        "T_mae": 926196045740.0,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.40578537504189
+    },
+    {
+      "epoch": 9,
+      "loss": 0.061831922713042185,
+      "regime": 0.009797623611551612,
+      "period": 0.0006537717580565521,
+      "T": 0.003953742491782913,
+      "T_hinge": 0.047373683210217246,
+      "stable": 5.3102542695246246e-05,
+      "val_score": -1.986837289730708,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 23.20170623064041,
+        "T_mae": 158105846339.0,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.37503366591409
+    },
+    {
+      "epoch": 10,
+      "loss": 0.14568072168300492,
+      "regime": 0.023768687407075623,
+      "period": 0.0009809766107824352,
+      "T": 0.015227186348439366,
+      "T_hinge": 0.1056626986491641,
+      "stable": 4.117171231069063e-05,
+      "val_score": -2.111198965708415,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 24.44532299041748,
+        "T_mae": 602944350616.0,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.35224970791023
+    },
+    {
+      "epoch": 11,
+      "loss": 0.04858189914030893,
+      "regime": 0.006860654930589685,
+      "period": 0.00021792629568632323,
+      "T": 0.004035314609370145,
+      "T_hinge": 0.037439949614437,
+      "stable": 2.805388679629878e-05,
+      "val_score": -1.9051289002100626,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 22.38462233543396,
+        "T_mae": 29793189756.0,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.348142040893435
+    },
+    {
+      "epoch": 12,
+      "loss": 0.026825966178684643,
+      "regime": 0.0009280879259054736,
+      "period": 0.0001915710354655618,
+      "T": 0.004402463810516852,
+      "T_hinge": 0.021291287983522603,
+      "stable": 1.2555796849100212e-05,
+      "val_score": -1.9914209703604382,
+      "val_all": {
+        "n": 64,
+        "regime_acc": 0.5,
+        "regime_macro_f1": 0.3333333333333333,
+        "stable_f1": null,
+        "stable_acc": 1.0,
+        "period_top1": 0.0,
+        "n_periodic": 32,
+        "T_mae_log": 23.247543036937714,
+        "T_mae": 91185446543.0,
+        "T_within_10pct_or_1": 0.0,
+        "n_cycle": 32
+      },
+      "train_s": 39.70710700005293
+    }
+  ],
+  "eval": {
+    "val": {
+      "k=4": {
+        "all": {
+          "n": 64,
+          "regime_acc": 0.5,
+          "regime_macro_f1": 0.3333333333333333,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 11.961954921483994,
+          "T_mae": 1738148.104232788,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deterministic": {
+          "n": 64,
+          "regime_acc": 0.5,
+          "regime_macro_f1": 0.3333333333333333,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 11.961954921483994,
+          "T_mae": 1738148.104232788,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "kind=langton": {
+          "n": 64,
+          "regime_acc": 0.5,
+          "regime_macro_f1": 0.3333333333333333,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 11.961954921483994,
+          "T_mae": 1738148.104232788,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "bucket=agent": {
+          "n": 64,
+          "regime_acc": 0.5,
+          "regime_macro_f1": 0.3333333333333333,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 11.961954921483994,
+          "T_mae": 1738148.104232788,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "cycle_in_warmup=no": {
+          "n": 64,
+          "regime_acc": 0.5,
+          "regime_macro_f1": 0.3333333333333333,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 11.961954921483994,
+          "T_mae": 1738148.104232788,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "k=1": {
+        "all": {
+          "n": 64,
+          "regime_acc": 0.515625,
+          "regime_macro_f1": 0.3904761904761905,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 10.02852275595069,
+          "T_mae": 179417.5152400583,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              30,
+              0
+            ],
+            [
+              0,
+              1,
+              31,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deterministic": {
+          "n": 64,
+          "regime_acc": 0.515625,
+          "regime_macro_f1": 0.3904761904761905,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 10.02852275595069,
+          "T_mae": 179417.5152400583,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              30,
+              0
+            ],
+            [
+              0,
+              1,
+              31,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "kind=langton": {
+          "n": 64,
+          "regime_acc": 0.515625,
+          "regime_macro_f1": 0.3904761904761905,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 10.02852275595069,
+          "T_mae": 179417.5152400583,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              30,
+              0
+            ],
+            [
+              0,
+              1,
+              31,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "bucket=agent": {
+          "n": 64,
+          "regime_acc": 0.515625,
+          "regime_macro_f1": 0.3904761904761905,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 10.02852275595069,
+          "T_mae": 179417.5152400583,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              30,
+              0
+            ],
+            [
+              0,
+              1,
+              31,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "cycle_in_warmup=no": {
+          "n": 64,
+          "regime_acc": 0.515625,
+          "regime_macro_f1": 0.3904761904761905,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "period_top1": 0.0,
+          "n_periodic": 32,
+          "T_mae_log": 10.02852275595069,
+          "T_mae": 179417.5152400583,
+          "T_within_10pct_or_1": 0.0,
+          "n_cycle": 32,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              30,
+              0
+            ],
+            [
+              0,
+              1,
+              31,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "test": {
+      "k=4": {
+        "all": {
+          "n": 48,
+          "regime_acc": 0.9791666666666666,
+          "regime_macro_f1": 0.9894736842105263,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              47,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deterministic": {
+          "n": 48,
+          "regime_acc": 0.9791666666666666,
+          "regime_macro_f1": 0.9894736842105263,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              47,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "kind=langton": {
+          "n": 48,
+          "regime_acc": 0.9791666666666666,
+          "regime_macro_f1": 0.9894736842105263,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              47,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "bucket=agent": {
+          "n": 48,
+          "regime_acc": 0.9791666666666666,
+          "regime_macro_f1": 0.9894736842105263,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              47,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "cycle_in_warmup=no": {
+          "n": 48,
+          "regime_acc": 0.9791666666666666,
+          "regime_macro_f1": 0.9894736842105263,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              47,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "k=1": {
+        "all": {
+          "n": 48,
+          "regime_acc": 0.6666666666666666,
+          "regime_macro_f1": 0.8,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deterministic": {
+          "n": 48,
+          "regime_acc": 0.6666666666666666,
+          "regime_macro_f1": 0.8,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "kind=langton": {
+          "n": 48,
+          "regime_acc": 0.6666666666666666,
+          "regime_macro_f1": 0.8,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "bucket=agent": {
+          "n": 48,
+          "regime_acc": 0.6666666666666666,
+          "regime_macro_f1": 0.8,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "cycle_in_warmup=no": {
+          "n": 48,
+          "regime_acc": 0.6666666666666666,
+          "regime_macro_f1": 0.8,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "test_ood": {
+      "k=4": {
+        "all": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deterministic": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "kind=langton": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "bucket=agent": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "cycle_in_warmup=no": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "k=1": {
+        "all": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deterministic": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "kind=langton": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "bucket=agent": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "cycle_in_warmup=no": {
+          "n": 128,
+          "regime_acc": 1.0,
+          "regime_macro_f1": 1.0,
+          "stable_f1": null,
+          "stable_acc": 1.0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              128,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "baselines": {
+    "val": {
+      "k=4": {
+        "majority": {
+          "all": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "median_T": {
+          "all": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "hash_warmup": {
+          "all": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 64,
+            "regime_acc": 0.5,
+            "regime_macro_f1": 0.3333333333333333,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "period_top1": 0.0,
+            "n_periodic": 32,
+            "T_mae_log": 0.0,
+            "T_mae": 0.0,
+            "T_within_10pct_or_1": 1.0,
+            "n_cycle": 32,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                32,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "k=4": {
+        "majority": {
+          "all": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "median_T": {
+          "all": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "hash_warmup": {
+          "all": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 48,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "test_ood": {
+      "k=4": {
+        "majority": {
+          "all": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "median_T": {
+          "all": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "hash_warmup": {
+          "all": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "deterministic": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "kind=langton": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "bucket=agent": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "cycle_in_warmup=no": {
+            "n": 128,
+            "regime_acc": 1.0,
+            "regime_macro_f1": 1.0,
+            "stable_f1": null,
+            "stable_acc": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                128,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

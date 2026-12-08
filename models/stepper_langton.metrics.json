@@ -1,0 +1,729 @@
+{
+  "family": "agent",
+  "best_epoch": 6,
+  "epochs_run": 22,
+  "train_minutes": 18.293254103466946,
+  "params": 317717,
+  "device": "mps",
+  "args": {
+    "family": "agent",
+    "data": "/Users/mihai/General/IA/CelLab/data/datasets/lab11_v2",
+    "out": "models/stepper_langton.pt",
+    "epochs": 60,
+    "steps_per_epoch": 0,
+    "seed": 0,
+    "batch_size": 64,
+    "otf_batch_size": 128,
+    "workers": 3,
+    "otf_workers": 7,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "cross_attn": false,
+    "no_count_onehot": false,
+    "d_cell": 128,
+    "d_hidden": 256,
+    "n_blocks": 4,
+    "cells_per_grid": 128,
+    "d_rule": 256,
+    "val_items": 8192,
+    "patience": 15,
+    "time_budget": 45.0,
+    "device": null
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 0.9629888318631113,
+      "train_acc": 0.04528061224489796,
+      "val_score": 0.12046370967741936,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.998962894562752,
+        "grid_acc": 0.2162298387096774,
+        "ant_acc": 0.6532258064516129,
+        "full_acc": 0.12046370967741936
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.998962894562752,
+        "grid_acc": 0.2162298387096774,
+        "ant_acc": 0.6532258064516129,
+        "full_acc": 0.12046370967741936
+      },
+      "val_stoch": null,
+      "lr": 0.0003353709423397698,
+      "train_s": 39.619285791995935
+    },
+    {
+      "epoch": 1,
+      "loss": 0.059376267279137154,
+      "train_acc": 0.2925170068027211,
+      "val_score": 0.23840725806451613,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9992163873487904,
+        "grid_acc": 0.23840725806451613,
+        "ant_acc": 1.0,
+        "full_acc": 0.23840725806451613
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9992163873487904,
+        "grid_acc": 0.23840725806451613,
+        "ant_acc": 1.0,
+        "full_acc": 0.23840725806451613
+      },
+      "val_stoch": null,
+      "lr": 0.0006671019944825858,
+      "train_s": 41.214607208035886
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0069061459349405,
+      "train_acc": 0.5412414965986394,
+      "val_score": 0.5569556451612904,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9995673394972279,
+        "grid_acc": 0.5569556451612904,
+        "ant_acc": 1.0,
+        "full_acc": 0.5569556451612904
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9995673394972279,
+        "grid_acc": 0.5569556451612904,
+        "ant_acc": 1.0,
+        "full_acc": 0.5569556451612904
+      },
+      "val_stoch": null,
+      "lr": 0.0009938441702975688,
+      "train_s": 41.23422429105267
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0026479652610791175,
+      "train_acc": 0.8322704081632653,
+      "val_score": 0.7429435483870968,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9997489683089718,
+        "grid_acc": 0.7429435483870968,
+        "ant_acc": 1.0,
+        "full_acc": 0.7429435483870968
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9997489683089718,
+        "grid_acc": 0.7429435483870968,
+        "ant_acc": 1.0,
+        "full_acc": 0.7429435483870968
+      },
+      "val_stoch": null,
+      "lr": 0.0009890738003669028,
+      "train_s": 36.01671204098966
+    },
+    {
+      "epoch": 4,
+      "loss": 0.0014944220560469798,
+      "train_acc": 0.9269770408163265,
+      "val_score": 0.8175403225806451,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9998218167212701,
+        "grid_acc": 0.8175403225806451,
+        "ant_acc": 1.0,
+        "full_acc": 0.8175403225806451
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.9998218167212701,
+        "grid_acc": 0.8175403225806451,
+        "ant_acc": 1.0,
+        "full_acc": 0.8175403225806451
+      },
+      "val_stoch": null,
+      "lr": 0.0009829629131445341,
+      "train_s": 35.406163958017714
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0009295770622865887,
+      "train_acc": 0.9702380952380952,
+      "val_score": 0.9702620967741935,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.999970959078881,
+        "grid_acc": 0.9702620967741935,
+        "ant_acc": 1.0,
+        "full_acc": 0.9702620967741935
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 0.999970959078881,
+        "grid_acc": 0.9702620967741935,
+        "ant_acc": 1.0,
+        "full_acc": 0.9702620967741935
+      },
+      "val_stoch": null,
+      "lr": 0.0009755282581475768,
+      "train_s": 35.31693708302919
+    },
+    {
+      "epoch": 6,
+      "loss": 0.000627396267531503,
+      "train_acc": 0.998937074829932,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0009667902132486009,
+      "train_s": 36.34347533294931
+    },
+    {
+      "epoch": 7,
+      "loss": 0.0004563135539219544,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0009567727288213005,
+      "train_s": 35.66749504103791
+    },
+    {
+      "epoch": 8,
+      "loss": 0.0003492975240053774,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0009455032620941839,
+      "train_s": 35.43713341699913
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0002762416925488775,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0009330127018922195,
+      "train_s": 36.029621583991684
+    },
+    {
+      "epoch": 10,
+      "loss": 0.00022404113262543314,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0009193352839727121,
+      "train_s": 35.755908916005865
+    },
+    {
+      "epoch": 11,
+      "loss": 0.00018469914540547092,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0009045084971874737,
+      "train_s": 36.10066270804964
+    },
+    {
+      "epoch": 12,
+      "loss": 0.00015513767859721113,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0008885729807284854,
+      "train_s": 35.729232916026376
+    },
+    {
+      "epoch": 13,
+      "loss": 0.00013160142902250016,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0008715724127386971,
+      "train_s": 35.812436584034
+    },
+    {
+      "epoch": 14,
+      "loss": 0.00011299092727071815,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0008535533905932737,
+      "train_s": 35.22286541596986
+    },
+    {
+      "epoch": 15,
+      "loss": 9.795274202582002e-05,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0008345653031794292,
+      "train_s": 35.47734329197556
+    },
+    {
+      "epoch": 16,
+      "loss": 8.533816494769892e-05,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0008146601955249188,
+      "train_s": 36.535359667032026
+    },
+    {
+      "epoch": 17,
+      "loss": 7.507449620225954e-05,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0007938926261462366,
+      "train_s": 35.80831766605843
+    },
+    {
+      "epoch": 18,
+      "loss": 6.663430706664388e-05,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0007723195175075136,
+      "train_s": 35.996169916936196
+    },
+    {
+      "epoch": 19,
+      "loss": 5.943157011148089e-05,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.00075,
+      "train_s": 35.57060116704088
+    },
+    {
+      "epoch": 20,
+      "loss": 5.3148280972136555e-05,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0007269952498697733,
+      "train_s": 35.92643470899202
+    },
+    {
+      "epoch": 21,
+      "loss": 4.789537973808866e-05,
+      "train_acc": 1.0,
+      "val_score": 1.0,
+      "val_all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_det": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "val_stoch": null,
+      "lr": 0.0007033683215379002,
+      "train_s": 36.62726599990856
+    }
+  ],
+  "eval": {
+    "val": {
+      "all": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "bucket=agent": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "colours=3": {
+        "grids": 992,
+        "cells": 1015808,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "colours=4": {
+        "grids": 992,
+        "cells": 1015808,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "deterministic": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "kind=langton": {
+        "grids": 1984,
+        "cells": 2031616,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      }
+    },
+    "test": {
+      "all": {
+        "grids": 1488,
+        "cells": 1523712,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "bucket=agent": {
+        "grids": 1488,
+        "cells": 1523712,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "colours=2": {
+        "grids": 496,
+        "cells": 507904,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "colours=4": {
+        "grids": 992,
+        "cells": 1015808,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "deterministic": {
+        "grids": 1488,
+        "cells": 1523712,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "kind=langton": {
+        "grids": 1488,
+        "cells": 1523712,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      }
+    },
+    "test_ood": {
+      "all": {
+        "grids": 3968,
+        "cells": 4063232,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "bucket=agent": {
+        "grids": 3968,
+        "cells": 4063232,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "colours=4": {
+        "grids": 3968,
+        "cells": 4063232,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "deterministic": {
+        "grids": 3968,
+        "cells": 4063232,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      },
+      "kind=langton": {
+        "grids": 3968,
+        "cells": 4063232,
+        "cell_acc": 1.0,
+        "grid_acc": 1.0,
+        "ant_acc": 1.0,
+        "full_acc": 1.0
+      }
+    }
+  }
+}

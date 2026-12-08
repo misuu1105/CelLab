@@ -1,0 +1,395 @@
+{
+  "family": "agent",
+  "best_epoch": 20,
+  "epochs_run": 21,
+  "train_minutes": 10.455823181949865,
+  "args": {
+    "family": "agent",
+    "data": "/Users/mihai/General/IA/CelLab/data/datasets/lab11_v2",
+    "out": null,
+    "models": "/Users/mihai/General/IA/CelLab/models",
+    "epochs": 40,
+    "seed": 0,
+    "batch_size": 64,
+    "workers": 4,
+    "lr": 0.001,
+    "patience": 10,
+    "time_budget": 10.0,
+    "eval_queries": 512,
+    "device": null
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 1.8407593400854814,
+      "val_det_acc": 0.0,
+      "train_s": 30.782924250001088
+    },
+    {
+      "epoch": 1,
+      "loss": 0.960828423500061,
+      "val_det_acc": 0.0,
+      "train_s": 29.7777887909906
+    },
+    {
+      "epoch": 2,
+      "loss": 0.7695008233973855,
+      "val_det_acc": 0.0,
+      "train_s": 30.087474667001516
+    },
+    {
+      "epoch": 3,
+      "loss": 0.6975502073764801,
+      "val_det_acc": 0.0,
+      "train_s": 30.08798733400181
+    },
+    {
+      "epoch": 4,
+      "loss": 0.651591674277657,
+      "val_det_acc": 0.005859375,
+      "train_s": 30.045309750013985
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6300407930424339,
+      "val_det_acc": 0.0,
+      "train_s": 29.734881542040966
+    },
+    {
+      "epoch": 6,
+      "loss": 0.6138926909158104,
+      "val_det_acc": 0.005859375,
+      "train_s": 29.85655691602733
+    },
+    {
+      "epoch": 7,
+      "loss": 0.600378405106695,
+      "val_det_acc": 0.01171875,
+      "train_s": 29.937066375045106
+    },
+    {
+      "epoch": 8,
+      "loss": 0.5867188243489516,
+      "val_det_acc": 0.04296875,
+      "train_s": 29.465088583063334
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5699978125722784,
+      "val_det_acc": 0.029296875,
+      "train_s": 29.719141917070374
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5636885236752661,
+      "val_det_acc": 0.041015625,
+      "train_s": 29.868924125097692
+    },
+    {
+      "epoch": 11,
+      "loss": 0.5517039471550992,
+      "val_det_acc": 0.044921875,
+      "train_s": 29.40664249996189
+    },
+    {
+      "epoch": 12,
+      "loss": 0.5406320691108704,
+      "val_det_acc": 0.044921875,
+      "train_s": 29.748161416035146
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5336690278429734,
+      "val_det_acc": 0.0234375,
+      "train_s": 30.267594791017473
+    },
+    {
+      "epoch": 14,
+      "loss": 0.529604518099835,
+      "val_det_acc": 0.046875,
+      "train_s": 29.450751290889457
+    },
+    {
+      "epoch": 15,
+      "loss": 0.5209696559529555,
+      "val_det_acc": 0.05078125,
+      "train_s": 29.841312833013944
+    },
+    {
+      "epoch": 16,
+      "loss": 0.5175475148778212,
+      "val_det_acc": 0.01953125,
+      "train_s": 30.00767600000836
+    },
+    {
+      "epoch": 17,
+      "loss": 0.5122101267701701,
+      "val_det_acc": 0.05078125,
+      "train_s": 29.516215540934354
+    },
+    {
+      "epoch": 18,
+      "loss": 0.5069223509023064,
+      "val_det_acc": 0.046875,
+      "train_s": 29.91417683288455
+    },
+    {
+      "epoch": 19,
+      "loss": 0.5021130607316369,
+      "val_det_acc": 0.048828125,
+      "train_s": 29.558025749982335
+    },
+    {
+      "epoch": 20,
+      "loss": 0.4963911834516023,
+      "val_det_acc": 0.060546875,
+      "train_s": 30.253215832985006
+    }
+  ],
+  "quick_eval_test": {
+    "n_queries": 384,
+    "k": 4,
+    "methods": {
+      "pipeline": {
+        "all": {
+          "n": 384,
+          "det_cell_acc": 0.9381077885627747,
+          "det_grid_acc": 0.2552083333333333,
+          "ant_acc": 0.3255208333333333,
+          "full_acc": 0.2552083333333333
+        },
+        "deterministic": {
+          "n": 384,
+          "det_cell_acc": 0.9381077885627747,
+          "det_grid_acc": 0.2552083333333333,
+          "ant_acc": 0.3255208333333333,
+          "full_acc": 0.2552083333333333
+        },
+        "N=1": {
+          "n": 37,
+          "det_cell_acc": 1.0,
+          "det_grid_acc": 1.0,
+          "ant_acc": 1.0,
+          "full_acc": 1.0
+        },
+        "N=1|deterministic": {
+          "n": 37,
+          "det_cell_acc": 1.0,
+          "det_grid_acc": 1.0,
+          "ant_acc": 1.0,
+          "full_acc": 1.0
+        },
+        "N=2-8": {
+          "n": 72,
+          "det_cell_acc": 0.9994032382965088,
+          "det_grid_acc": 0.8472222222222222,
+          "ant_acc": 0.8611111111111112,
+          "full_acc": 0.8472222222222222
+        },
+        "N=2-8|deterministic": {
+          "n": 72,
+          "det_cell_acc": 0.9994032382965088,
+          "det_grid_acc": 0.8472222222222222,
+          "ant_acc": 0.8611111111111112,
+          "full_acc": 0.8472222222222222
+        },
+        "N=9-64": {
+          "n": 79,
+          "det_cell_acc": 0.9903579950332642,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.16455696202531644,
+          "full_acc": 0.0
+        },
+        "N=9-64|deterministic": {
+          "n": 79,
+          "det_cell_acc": 0.9903579950332642,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.16455696202531644,
+          "full_acc": 0.0
+        },
+        "N=65-1024": {
+          "n": 196,
+          "det_cell_acc": 0.8828473687171936,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.0663265306122449,
+          "full_acc": 0.0
+        },
+        "N=65-1024|deterministic": {
+          "n": 196,
+          "det_cell_acc": 0.8828473687171936,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.0663265306122449,
+          "full_acc": 0.0
+        },
+        "regime=no_cycle_within_limit": {
+          "n": 384,
+          "det_cell_acc": 0.9381077885627747,
+          "det_grid_acc": 0.2552083333333333,
+          "ant_acc": 0.3255208333333333,
+          "full_acc": 0.2552083333333333
+        },
+        "seconds_per_query": 0.0032927336169450427
+      },
+      "jump": {
+        "all": {
+          "n": 384,
+          "det_cell_acc": 0.9372532963752747,
+          "det_grid_acc": 0.08072916666666667,
+          "ant_acc": 0.23177083333333334,
+          "full_acc": 0.08072916666666667
+        },
+        "deterministic": {
+          "n": 384,
+          "det_cell_acc": 0.9372532963752747,
+          "det_grid_acc": 0.08072916666666667,
+          "ant_acc": 0.23177083333333334,
+          "full_acc": 0.08072916666666667
+        },
+        "N=1": {
+          "n": 37,
+          "det_cell_acc": 0.9996568560600281,
+          "det_grid_acc": 0.7297297297297297,
+          "ant_acc": 1.0,
+          "full_acc": 0.7297297297297297
+        },
+        "N=1|deterministic": {
+          "n": 37,
+          "det_cell_acc": 0.9996568560600281,
+          "det_grid_acc": 0.7297297297297297,
+          "ant_acc": 1.0,
+          "full_acc": 0.7297297297297297
+        },
+        "N=2-8": {
+          "n": 72,
+          "det_cell_acc": 0.9967312216758728,
+          "det_grid_acc": 0.05555555555555555,
+          "ant_acc": 0.5833333333333334,
+          "full_acc": 0.05555555555555555
+        },
+        "N=2-8|deterministic": {
+          "n": 72,
+          "det_cell_acc": 0.9967312216758728,
+          "det_grid_acc": 0.05555555555555555,
+          "ant_acc": 0.5833333333333334,
+          "full_acc": 0.05555555555555555
+        },
+        "N=9-64": {
+          "n": 79,
+          "det_cell_acc": 0.9899623990058899,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.05063291139240506,
+          "full_acc": 0.0
+        },
+        "N=9-64|deterministic": {
+          "n": 79,
+          "det_cell_acc": 0.9899623990058899,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.05063291139240506,
+          "full_acc": 0.0
+        },
+        "N=65-1024": {
+          "n": 196,
+          "det_cell_acc": 0.8823790550231934,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.030612244897959183,
+          "full_acc": 0.0
+        },
+        "N=65-1024|deterministic": {
+          "n": 196,
+          "det_cell_acc": 0.8823790550231934,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.030612244897959183,
+          "full_acc": 0.0
+        },
+        "regime=no_cycle_within_limit": {
+          "n": 384,
+          "det_cell_acc": 0.9372532963752747,
+          "det_grid_acc": 0.08072916666666667,
+          "ant_acc": 0.23177083333333334,
+          "full_acc": 0.08072916666666667
+        },
+        "seconds_per_query": 0.000661446289086598
+      },
+      "copy_last": {
+        "all": {
+          "n": 384,
+          "det_cell_acc": 0.9376042485237122,
+          "det_grid_acc": 0.046875,
+          "ant_acc": 0.0625,
+          "full_acc": 0.046875
+        },
+        "deterministic": {
+          "n": 384,
+          "det_cell_acc": 0.9376042485237122,
+          "det_grid_acc": 0.046875,
+          "ant_acc": 0.0625,
+          "full_acc": 0.046875
+        },
+        "N=1": {
+          "n": 37,
+          "det_cell_acc": 0.998046875,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.0,
+          "full_acc": 0.0
+        },
+        "N=1|deterministic": {
+          "n": 37,
+          "det_cell_acc": 0.998046875,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.0,
+          "full_acc": 0.0
+        },
+        "N=2-8": {
+          "n": 72,
+          "det_cell_acc": 0.9983452558517456,
+          "det_grid_acc": 0.25,
+          "ant_acc": 0.2638888888888889,
+          "full_acc": 0.25
+        },
+        "N=2-8|deterministic": {
+          "n": 72,
+          "det_cell_acc": 0.9983452558517456,
+          "det_grid_acc": 0.25,
+          "ant_acc": 0.2638888888888889,
+          "full_acc": 0.25
+        },
+        "N=9-64": {
+          "n": 79,
+          "det_cell_acc": 0.990086019039154,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.02531645569620253,
+          "full_acc": 0.0
+        },
+        "N=9-64|deterministic": {
+          "n": 79,
+          "det_cell_acc": 0.990086019039154,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.02531645569620253,
+          "full_acc": 0.0
+        },
+        "N=65-1024": {
+          "n": 196,
+          "det_cell_acc": 0.8827278017997742,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.015306122448979591,
+          "full_acc": 0.0
+        },
+        "N=65-1024|deterministic": {
+          "n": 196,
+          "det_cell_acc": 0.8827278017997742,
+          "det_grid_acc": 0.0,
+          "ant_acc": 0.015306122448979591,
+          "full_acc": 0.0
+        },
+        "regime=no_cycle_within_limit": {
+          "n": 384,
+          "det_cell_acc": 0.9376042485237122,
+          "det_grid_acc": 0.046875,
+          "ant_acc": 0.0625,
+          "full_acc": 0.046875
+        },
+        "seconds_per_query": 1.3305669199326076e-05
+      }
+    }
+  }
+}
