@@ -25,7 +25,7 @@ def save_simulation(state:WorldState, spec:BaseAutomatonSpec, base_filename: str
     #serializam specificatia folosind direct json de la pydantic(converteste automat seturile la model_dump_json)
     if hasattr(spec, "model_dump_json"):
         spec_data=json.loads(spec.model_dump_json())
-    elif hasattr(spec, "model_dump_"):
+    elif hasattr(spec, "model_dump"):
         spec_data=spec.model_dump(mode="json")
     else:
         spec_data=spec
